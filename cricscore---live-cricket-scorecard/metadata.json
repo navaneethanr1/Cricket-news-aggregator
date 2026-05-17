@@ -1,0 +1,5 @@
+{
+  "name": "CricScore - Live Cricket Scorecard",
+  "description": "A professional cricket scorecard UI inspired by Cricbuzz, featuring live match tracking, detailed scorecards, and match info.",
+  "requestFramePermissions": []
+}
